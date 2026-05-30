@@ -1,0 +1,30 @@
+[2026-05-28 18:18:45.999][request][INFO] GET /api/ciphers/organization-details?organizationId=282a0420-7717-4
+[2026-05-28 18:18:46.003][response][INFO] (get_org_details) GET /api/ciphers/organization-details?<data..> => 200 OK
+[2026-05-28 18:19:02.535][request][INFO] GET /api/organizations/282a0420-7717-4e0d-887a-bd3f9c91acf8/users/mini-details
+[2026-05-28 18:19:02.535][request][INFO] GET /api/organizations/282a0420-7717-4e0d-887a-bd3f9c91acf8/collections/details
+[2026-05-28 18:19:02.541][response][INFO] (get_org_user_mini_details) GET /api/organizations/<org_id>/users/mini-details => 200 OK
+[2026-05-28 18:19:02.544][response][INFO] (get_org_collections_details) GET /api/organizations/<org_id>/collections/details => 200 OK
+[2026-05-28 18:19:24.146][request][INFO] POST /api/organizations/282a0420-7717-4e0d-887a-bd3f9c91acf8/collections
+[2026-05-28 18:19:24.151][response][INFO] (post_organization_collections) POST /api/organizations/<org_id>/collections => 200 OK
+[2026-05-28 18:19:24.241][request][INFO] GET /api/ciphers/organization-details?organizationId=282a0420-7717-4
+[2026-05-28 18:19:24.242][request][INFO] GET /api/organizations/282a0420-7717-4e0d-887a-bd3f9c91acf8/collections/details
+[2026-05-28 18:19:24.246][response][INFO] (get_org_details) GET /api/ciphers/organization-details?<data..> => 200 OK
+[2026-05-28 18:19:24.247][response][INFO] (get_org_collections_details) GET /api/organizations/<org_id>/collections/details => 200 OK
+[2026-05-28 18:19:24.307][request][INFO] GET /api/ciphers/organization-details?organizationId=282a0420-7717-4
+[2026-05-28 18:19:24.311][response][INFO] (get_org_details) GET /api/ciphers/organization-details?<data..> => 200 OK
+[2026-05-28 18:19:35.253][request][INFO] GET /api/organizations/282a0420-7717-4e0d-887a-bd3f9c91acf8/users?includeCollections=true
+[2026-05-28 18:19:35.254][request][INFO] GET /api/organizations/282a0420-7717-4e0d-887a-bd3f9c91acf8/collections
+[2026-05-28 18:19:35.258][request][INFO] GET /api/organizations/282a0420-7717-4e0d-887a-bd3f9c91acf8/billing/vnext/self-host/metadata
+[2026-05-28 18:19:35.259][response][INFO] (get_members) GET /api/organizations/<org_id>/users?<data..> => 200 OK
+[2026-05-28 18:19:35.262][response][INFO] (get_org_collections) GET /api/organizations/<org_id>/collections => 200 OK
+[2026-05-28 18:19:35.261][response][INFO] (get_self_host_billing_metadata) GET /api/organizations/<_org_id>/billing/vnext/self-host/metadata => 200 OK
+[2026-05-28 18:19:39.041][request][INFO] GET /api/organizations/282a0420-7717-4e0d-887a-bd3f9c91acf8/collections/details
+[2026-05-28 18:19:39.044][response][INFO] (get_org_collections_details) GET /api/organizations/<org_id>/collections/details => 200 OK
+[2026-05-28 18:21:10.992][request][INFO] POST /api/organizations/282a0420-7717-4e0d-887a-bd3f9c91acf8/users/invite
+[2026-05-28 18:21:11.004][response][INFO] (send_invite) POST /api/organizations/<org_id>/users/invite => 200 OK
+[2026-05-28 18:21:11.098][request][INFO] GET /api/organizations/282a0420-7717-4e0d-887a-bd3f9c91acf8/users?includeCollections=true
+[2026-05-28 18:21:11.102][response][INFO] (get_members) GET /api/organizations/<org_id>/users?<data..> => 200 OK
+[2026-05-28 18:21:11.104][request][INFO] GET /api/organizations/282a0420-7717-4e0d-887a-bd3f9c91acf8/collections
+[2026-05-28 18:21:11.106][response][INFO] (get_org_collections) GET /api/organizations/<org_id>/collections => 200 OK
+[2026-05-28 18:21:11.155][request][INFO] GET /api/organizations/282a0420-7717-4e0d-887a-bd3f9c91acf8/billing/vnext/self-host/metadata
+[2026-05-28 18:21:11.158][response][INFO] (get_self_host_billing_metadata) GET /api/organizations/<_org_id>/billing/vnext/self-host/metadata => 200 OK
